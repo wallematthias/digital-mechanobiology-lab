@@ -2,8 +2,8 @@
   "source": "OpenAlex",
   "authorId": "https://openalex.org/A5038718884",
   "orcid": "https://orcid.org/0000-0003-3250-8143",
-  "updated": "2026-12-02",
-  "workCount": 31,
+  "updated": "2027-01-01",
+  "workCount": 30,
   "nodes": [
     {
       "id": "https://openalex.org/I35440088",
@@ -227,28 +227,28 @@
         "Callie E. Stirling",
         "Carrie Ye",
         "Danielle E. Whittier",
+        "Jasmine Gill",
         "Lauren A. Burt",
         "Leigh Gabel",
-        "Michael John Gill",
         "Michael T. Kuczynski",
         "Nathan J. Neeteson",
         "Nina Pavlovic",
         "Paul A. Hulme",
-        "Sarah L. Manske",
-        "Steven K. Boyd"
+        "Sarah Lynn Manske",
+        "Steven Kyle Boyd"
       ],
       "papers": [
-        {
-          "id": "https://openalex.org/W7130608854",
-          "title": "Early skeletal deteriorations following short-duration spaceflight",
-          "year": 2026,
-          "doi": "https://doi.org/10.1038/s41526-026-00578-0"
-        },
         {
           "id": "https://openalex.org/W7130674710",
           "title": "Open and reproducible research in musculoskeletal imaging: Why it matters and how to implement it with the guidelines of the ORMIR community",
           "year": 2026,
           "doi": "https://doi.org/10.1093/jbmrpl/ziag025"
+        },
+        {
+          "id": "https://openalex.org/W7130608854",
+          "title": "Early skeletal deteriorations following short-duration spaceflight",
+          "year": 2026,
+          "doi": "https://doi.org/10.1038/s41526-026-00578-0"
         },
         {
           "id": "https://openalex.org/W7128678583",
@@ -275,16 +275,16 @@
           "doi": "https://doi.org/10.1093/jbmr/zjag158"
         },
         {
-          "id": "https://openalex.org/W4408744621",
-          "title": "Structural alterations during fracture healing lead to void spaces developing in surrounding bone microarchitecture",
-          "year": 2025,
-          "doi": "https://doi.org/10.1093/jbmr/zjaf046"
-        },
-        {
           "id": "https://openalex.org/W4412704756",
           "title": "Recovery of bone microarchitecture and density four years after spaceflight: two case studies",
           "year": 2025,
           "doi": "https://doi.org/10.1038/s41526-025-00511-x"
+        },
+        {
+          "id": "https://openalex.org/W4408744621",
+          "title": "Structural alterations during fracture healing lead to void spaces developing in surrounding bone microarchitecture",
+          "year": 2025,
+          "doi": "https://doi.org/10.1093/jbmr/zjaf046"
         },
         {
           "id": "https://openalex.org/W4413826251",
@@ -323,27 +323,29 @@
         "Annabel R Bugbird",
         "Bryn E. Matheson",
         "Callie E. Stirling",
+        "Carrie Ye",
         "Danielle E. Whittier",
+        "Lauren A. Burt",
         "Leigh Gabel",
         "Michael T. Kuczynski",
         "Nathan J. Neeteson",
         "Nina Pavlovic",
         "Paul A. Hulme",
-        "Sarah L. Manske",
-        "Steven K. Boyd"
+        "Sarah Lynn Manske",
+        "Steven Kyle Boyd"
       ],
       "papers": [
-        {
-          "id": "https://openalex.org/W7130608854",
-          "title": "Early skeletal deteriorations following short-duration spaceflight",
-          "year": 2026,
-          "doi": "https://doi.org/10.1038/s41526-026-00578-0"
-        },
         {
           "id": "https://openalex.org/W7130674710",
           "title": "Open and reproducible research in musculoskeletal imaging: Why it matters and how to implement it with the guidelines of the ORMIR community",
           "year": 2026,
           "doi": "https://doi.org/10.1093/jbmrpl/ziag025"
+        },
+        {
+          "id": "https://openalex.org/W7130608854",
+          "title": "Early skeletal deteriorations following short-duration spaceflight",
+          "year": 2026,
+          "doi": "https://doi.org/10.1038/s41526-026-00578-0"
         },
         {
           "id": "https://openalex.org/W7128678583",
@@ -358,16 +360,22 @@
           "doi": "https://doi.org/10.1016/b978-0-443-26739-0.00015-6"
         },
         {
-          "id": "https://openalex.org/W4408744621",
-          "title": "Structural alterations during fracture healing lead to void spaces developing in surrounding bone microarchitecture",
-          "year": 2025,
-          "doi": "https://doi.org/10.1093/jbmr/zjaf046"
+          "id": "https://openalex.org/W7225561010",
+          "title": "Opportunistic osteoporosis screening using CT-derived volumetric bone mineral density reference curves",
+          "year": 2026,
+          "doi": "https://doi.org/10.1093/jbmr/zjag158"
         },
         {
           "id": "https://openalex.org/W4412704756",
           "title": "Recovery of bone microarchitecture and density four years after spaceflight: two case studies",
           "year": 2025,
           "doi": "https://doi.org/10.1038/s41526-025-00511-x"
+        },
+        {
+          "id": "https://openalex.org/W4408744621",
+          "title": "Structural alterations during fracture healing lead to void spaces developing in surrounding bone microarchitecture",
+          "year": 2025,
+          "doi": "https://doi.org/10.1093/jbmr/zjaf046"
         },
         {
           "id": "https://openalex.org/W4413826251",
@@ -403,7 +411,6 @@
         "Brian D. Snyder",
         "Daniel V Kassey",
         "Diana Yeritsyan",
-        "Edward K. Rodriguez",
         "Edward Kenneth Rodriguez",
         "Indeevar R. Beeram",
         "Jonathan Egan",
@@ -432,7 +439,7 @@
         },
         {
           "id": "https://openalex.org/W4393160845",
-          "title": "Q uantitative 1H Magnetic Resonance Imaging on Normal and Pathologic Rat Bones by Solid‐State 1H ZTE Sequence with Water and Fat Suppression",
+          "title": "Quantitative 1H Magnetic Resonance Imaging on Normal and Pathologic Rat Bones by Solid‐State 1H ZTE Sequence with Water and Fat Suppression",
           "year": 2024,
           "doi": "https://doi.org/10.1002/jmri.29361"
         },
@@ -464,7 +471,6 @@
         "Brian D. Snyder",
         "Daniel V Kassey",
         "Diana Yeritsyan",
-        "Edward K. Rodriguez",
         "Edward Kenneth Rodriguez",
         "Jerome L. Ackerman",
         "Jonathan Egan",
@@ -494,7 +500,7 @@
         },
         {
           "id": "https://openalex.org/W4393160845",
-          "title": "Q uantitative 1H Magnetic Resonance Imaging on Normal and Pathologic Rat Bones by Solid‐State 1H ZTE Sequence with Water and Fat Suppression",
+          "title": "Quantitative 1H Magnetic Resonance Imaging on Normal and Pathologic Rat Bones by Solid‐State 1H ZTE Sequence with Water and Fat Suppression",
           "year": 2024,
           "doi": "https://doi.org/10.1002/jmri.29361"
         },
@@ -599,7 +605,7 @@
         },
         {
           "id": "https://openalex.org/W4393160845",
-          "title": "Q uantitative 1H Magnetic Resonance Imaging on Normal and Pathologic Rat Bones by Solid‐State 1H ZTE Sequence with Water and Fat Suppression",
+          "title": "Quantitative 1H Magnetic Resonance Imaging on Normal and Pathologic Rat Bones by Solid‐State 1H ZTE Sequence with Water and Fat Suppression",
           "year": 2024,
           "doi": "https://doi.org/10.1002/jmri.29361"
         },
@@ -645,7 +651,7 @@
         },
         {
           "id": "https://openalex.org/W4393160845",
-          "title": "Q uantitative 1H Magnetic Resonance Imaging on Normal and Pathologic Rat Bones by Solid‐State 1H ZTE Sequence with Water and Fat Suppression",
+          "title": "Quantitative 1H Magnetic Resonance Imaging on Normal and Pathologic Rat Bones by Solid‐State 1H ZTE Sequence with Water and Fat Suppression",
           "year": 2024,
           "doi": "https://doi.org/10.1002/jmri.29361"
         },
@@ -695,7 +701,7 @@
         },
         {
           "id": "https://openalex.org/W4393160845",
-          "title": "Q uantitative 1H Magnetic Resonance Imaging on Normal and Pathologic Rat Bones by Solid‐State 1H ZTE Sequence with Water and Fat Suppression",
+          "title": "Quantitative 1H Magnetic Resonance Imaging on Normal and Pathologic Rat Bones by Solid‐State 1H ZTE Sequence with Water and Fat Suppression",
           "year": 2024,
           "doi": "https://doi.org/10.1002/jmri.29361"
         },
@@ -800,44 +806,6 @@
       ]
     },
     {
-      "id": "https://openalex.org/I143397708",
-      "name": "Innsbruck Medical University",
-      "city": "Innsbruck",
-      "country": "AT",
-      "latitude": 47.26266,
-      "longitude": 11.39454,
-      "authors": [
-        "Gerard Degenhart",
-        "Michael Blauth"
-      ],
-      "papers": [
-        {
-          "id": "https://openalex.org/W7130674710",
-          "title": "Open and reproducible research in musculoskeletal imaging: Why it matters and how to implement it with the guidelines of the ORMIR community",
-          "year": 2026,
-          "doi": "https://doi.org/10.1093/jbmrpl/ziag025"
-        },
-        {
-          "id": "https://openalex.org/W4367609616",
-          "title": "Precision of bone mechanoregulation assessment in humans using longitudinal high-resolution peripheral quantitative computed tomography in vivo",
-          "year": 2023,
-          "doi": "https://doi.org/10.1016/j.bone.2023.116780"
-        },
-        {
-          "id": "https://openalex.org/W3177029177",
-          "title": "Bone Mechanoregulation Allows Subject-Specific Load Estimation Based on Time-Lapsed Micro-CT and HR-pQCT in Vivo",
-          "year": 2021,
-          "doi": "https://doi.org/10.3389/fbioe.2021.677985"
-        },
-        {
-          "id": "https://openalex.org/W3164874695",
-          "title": "Tissue-level mechanical stimuli drive bone formation and resorption in humans and mice",
-          "year": 2021,
-          "doi": "https://doi.org/10.1016/j.bonr.2021.101032"
-        }
-      ]
-    },
-    {
       "id": "https://openalex.org/I2801112126",
       "name": "University Hospital of Bern",
       "city": "Bern",
@@ -896,7 +864,7 @@
         },
         {
           "id": "https://openalex.org/W4393160845",
-          "title": "Q uantitative 1H Magnetic Resonance Imaging on Normal and Pathologic Rat Bones by Solid‐State 1H ZTE Sequence with Water and Fat Suppression",
+          "title": "Quantitative 1H Magnetic Resonance Imaging on Normal and Pathologic Rat Bones by Solid‐State 1H ZTE Sequence with Water and Fat Suppression",
           "year": 2024,
           "doi": "https://doi.org/10.1002/jmri.29361"
         },
@@ -909,43 +877,12 @@
       ]
     },
     {
-      "id": "https://openalex.org/I63966007",
-      "name": "Massachusetts Institute of Technology",
-      "city": "Cambridge",
-      "country": "US",
-      "latitude": 42.3751,
-      "longitude": -71.10561,
-      "authors": [
-        "Jerome L. Ackerman"
-      ],
-      "papers": [
-        {
-          "id": "https://openalex.org/W4411486690",
-          "title": "Using solid-state MRI and a double-tuned RF coil to quantify bone matrix and mineral densities in rat bones",
-          "year": 2025,
-          "doi": "https://doi.org/10.1016/j.jmr.2025.107925"
-        },
-        {
-          "id": "https://openalex.org/W4393160845",
-          "title": "Q uantitative 1H Magnetic Resonance Imaging on Normal and Pathologic Rat Bones by Solid‐State 1H ZTE Sequence with Water and Fat Suppression",
-          "year": 2024,
-          "doi": "https://doi.org/10.1002/jmri.29361"
-        },
-        {
-          "id": "https://openalex.org/W4390245707",
-          "title": "Quantitative 31P magnetic resonance imaging on pathologic rat bones by ZTE at 7T",
-          "year": 2023,
-          "doi": "https://doi.org/10.1016/j.bone.2023.116996"
-        }
-      ]
-    },
-    {
-      "id": "https://openalex.org/I4210162546",
-      "name": "University Hospital Innsbruck",
+      "id": "https://openalex.org/I4210102963",
+      "name": "University Clinic of Traumatology",
       "city": "Innsbruck",
       "country": "AT",
-      "latitude": 47.26266,
-      "longitude": 11.39454,
+      "latitude": 47.2633171081543,
+      "longitude": 11.387460708618164,
       "authors": [
         "Kerstin Stock",
         "Michael Blauth"
@@ -997,6 +934,32 @@
       ]
     },
     {
+      "id": "https://openalex.org/I143397708",
+      "name": "Innsbruck Medical University",
+      "city": "Innsbruck",
+      "country": "AT",
+      "latitude": 47.26266,
+      "longitude": 11.39454,
+      "authors": [
+        "Gerard Degenhart",
+        "Michael Blauth"
+      ],
+      "papers": [
+        {
+          "id": "https://openalex.org/W7130674710",
+          "title": "Open and reproducible research in musculoskeletal imaging: Why it matters and how to implement it with the guidelines of the ORMIR community",
+          "year": 2026,
+          "doi": "https://doi.org/10.1093/jbmrpl/ziag025"
+        },
+        {
+          "id": "https://openalex.org/W4367609616",
+          "title": "Precision of bone mechanoregulation assessment in humans using longitudinal high-resolution peripheral quantitative computed tomography in vivo",
+          "year": 2023,
+          "doi": "https://doi.org/10.1016/j.bone.2023.116780"
+        }
+      ]
+    },
+    {
       "id": "https://openalex.org/I4210148941",
       "name": "IU International University of Applied Sciences",
       "city": "Erfurt",
@@ -1028,32 +991,6 @@
       "country": "US",
       "latitude": 29.763280868530273,
       "longitude": -95.36327362060547,
-      "authors": [
-        "Jean D. Sibonga",
-        "Scott M. Smith"
-      ],
-      "papers": [
-        {
-          "id": "https://openalex.org/W4412704756",
-          "title": "Recovery of bone microarchitecture and density four years after spaceflight: two case studies",
-          "year": 2025,
-          "doi": "https://doi.org/10.1038/s41526-025-00511-x"
-        },
-        {
-          "id": "https://openalex.org/W4405632920",
-          "title": "Tracking of spaceflight-induced bone remodeling reveals a limited time frame for recovery of resorption sites in humans",
-          "year": 2024,
-          "doi": "https://doi.org/10.1126/sciadv.adq3632"
-        }
-      ]
-    },
-    {
-      "id": "https://openalex.org/I4210124779",
-      "name": "National Aeronautics and Space Administration",
-      "city": "Washington",
-      "country": "US",
-      "latitude": 38.89511,
-      "longitude": -77.03637,
       "authors": [
         "Jean D. Sibonga",
         "Scott M. Smith"
@@ -1125,32 +1062,6 @@
       ]
     },
     {
-      "id": "https://openalex.org/I190249584",
-      "name": "Universität Innsbruck",
-      "city": "Innsbruck",
-      "country": "AT",
-      "latitude": 47.26266,
-      "longitude": 11.39454,
-      "authors": [
-        "Gerard Degenhart",
-        "Michael Blauth"
-      ],
-      "papers": [
-        {
-          "id": "https://openalex.org/W7130674710",
-          "title": "Open and reproducible research in musculoskeletal imaging: Why it matters and how to implement it with the guidelines of the ORMIR community",
-          "year": 2026,
-          "doi": "https://doi.org/10.1093/jbmrpl/ziag025"
-        },
-        {
-          "id": "https://openalex.org/W4367609616",
-          "title": "Precision of bone mechanoregulation assessment in humans using longitudinal high-resolution peripheral quantitative computed tomography in vivo",
-          "year": 2023,
-          "doi": "https://doi.org/10.1016/j.bone.2023.116780"
-        }
-      ]
-    },
-    {
       "id": "https://openalex.org/I4210088053",
       "name": "Universitätsklinikum Erlangen",
       "city": "Erlangen",
@@ -1176,6 +1087,31 @@
       ]
     },
     {
+      "id": "https://openalex.org/I4210162546",
+      "name": "University Hospital Innsbruck",
+      "city": "Innsbruck",
+      "country": "AT",
+      "latitude": 47.26266,
+      "longitude": 11.39454,
+      "authors": [
+        "Michael Blauth"
+      ],
+      "papers": [
+        {
+          "id": "https://openalex.org/W3177029177",
+          "title": "Bone Mechanoregulation Allows Subject-Specific Load Estimation Based on Time-Lapsed Micro-CT and HR-pQCT in Vivo",
+          "year": 2021,
+          "doi": "https://doi.org/10.3389/fbioe.2021.677985"
+        },
+        {
+          "id": "https://openalex.org/W3164874695",
+          "title": "Tissue-level mechanical stimuli drive bone formation and resorption in humans and mice",
+          "year": 2021,
+          "doi": "https://doi.org/10.1016/j.bonr.2021.101032"
+        }
+      ]
+    },
+    {
       "id": "https://openalex.org/I154425047",
       "name": "University of Alberta",
       "city": "Edmonton",
@@ -1185,7 +1121,7 @@
       "authors": [
         "Carrie Ye",
         "Jasmine Gill",
-        "John Walker",
+        "John W. T. Walker",
         "Thomas G. Salopek"
       ],
       "papers": [
@@ -1229,28 +1165,6 @@
       ]
     },
     {
-      "id": "https://openalex.org/I4210121880",
-      "name": "Alberta Bone and Joint Health Institute",
-      "city": "Calgary",
-      "country": "CA",
-      "latitude": 51.06645584106445,
-      "longitude": -114.13624572753906,
-      "authors": [
-        "Bryn E. Matheson",
-        "Carrie Ye",
-        "Lauren A. Burt",
-        "Steven K. Boyd"
-      ],
-      "papers": [
-        {
-          "id": "https://openalex.org/W7225561010",
-          "title": "Opportunistic osteoporosis screening using CT-derived volumetric bone mineral density reference curves",
-          "year": 2026,
-          "doi": "https://doi.org/10.1093/jbmr/zjag158"
-        }
-      ]
-    },
-    {
       "id": "https://openalex.org/I4389425471",
       "name": "Alberta Children's Hospital Research Institute",
       "city": "Calgary",
@@ -1267,6 +1181,25 @@
           "title": "Tracking of spaceflight-induced bone remodeling reveals a limited time frame for recovery of resorption sites in humans",
           "year": 2024,
           "doi": "https://doi.org/10.1126/sciadv.adq3632"
+        }
+      ]
+    },
+    {
+      "id": "https://openalex.org/I4210148922",
+      "name": "Arthritis Research Centre of Canada",
+      "city": "Vancouver",
+      "country": "CA",
+      "latitude": 49.24966,
+      "longitude": -123.11934,
+      "authors": [
+        "Carrie Ye"
+      ],
+      "papers": [
+        {
+          "id": "https://openalex.org/W7128678583",
+          "title": "Association of immune checkpoint inhibitors with muscle mass and density in patients with melanoma",
+          "year": 2026,
+          "doi": "https://doi.org/10.1093/oncolo/oyag029"
         }
       ]
     },
@@ -1554,7 +1487,7 @@
       "latitude": 45.50884,
       "longitude": -73.58781,
       "authors": [
-        "Bettina  M. Willie",
+        "Bettina M. Willie",
         "Seyedmahdi Hosseinitabatabaei"
       ],
       "papers": [
@@ -1631,7 +1564,7 @@
       "latitude": 40.42587,
       "longitude": -86.90807,
       "authors": [
-        "Rachel  Kathleen Surowiec",
+        "Rachel Kathleen Surowiec",
         "YoungJun Lee"
       ],
       "papers": [
@@ -1708,7 +1641,7 @@
       "latitude": 45.50007247924805,
       "longitude": -73.58821868896484,
       "authors": [
-        "Bettina  M. Willie"
+        "Bettina M. Willie"
       ],
       "papers": [
         {
@@ -1728,7 +1661,7 @@
       "longitude": -118.32836151123047,
       "authors": [
         "Jaime Mateus",
-        "M. J. F. Rosenberg"
+        "Marissa J. F. Rosenberg"
       ],
       "papers": [
         {
@@ -1770,6 +1703,25 @@
         "Kathryn S. Stok",
         "Michelle Alejandra Espinosa-Hernandez",
         "Pholpat Durongbhan"
+      ],
+      "papers": [
+        {
+          "id": "https://openalex.org/W7130674710",
+          "title": "Open and reproducible research in musculoskeletal imaging: Why it matters and how to implement it with the guidelines of the ORMIR community",
+          "year": 2026,
+          "doi": "https://doi.org/10.1093/jbmrpl/ziag025"
+        }
+      ]
+    },
+    {
+      "id": "https://openalex.org/I190249584",
+      "name": "Universität Innsbruck",
+      "city": "Innsbruck",
+      "country": "AT",
+      "latitude": 47.26266,
+      "longitude": 11.39454,
+      "authors": [
+        "Gerard Degenhart"
       ],
       "papers": [
         {
